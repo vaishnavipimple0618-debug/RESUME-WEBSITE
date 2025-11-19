@@ -1,0 +1,68 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #f4f4f4;
+    color: #333;
+    transition: background 0.3s, color 0.3s;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 20px 0;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #444;
+}
+
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+.project-card {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 4px solid #333;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+    margin-top: 20px;
+}
+
+/* Dark Mode */
+.dark-mode {
+    background: #222;
+    color: #f4f4f4;
+}
+
+.dark-mode header {
+    background: #111;
+}
+
+.dark-mode .project-card {
+    background: #333;
+    border-left-color: #f4f4f4;
+}
